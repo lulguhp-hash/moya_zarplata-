@@ -12,3 +12,6 @@ input[type=month],input[type=date]{max-width:100%;min-width:0}
 input:disabled{opacity:.75;color:var(--text);-webkit-text-fill-color:var(--text)}
 .cell.planDay,.cell.planNight,.swatch.planDay{border:1px dashed #8b9bae;color:#bac6d6;background:#202936}
 .choices button{overflow-wrap:anywhere}
+
+/* V2.2 */
+.cell{height:82px;justify-content:flex-start;gap:2px}.cell .mark{margin-top:auto}.cell .shiftvalue{font-size:clamp(8px,2.25vw,11px);font-weight:600;white-space:nowrap;letter-spacing:-.3px}.cell .transfer{font-size:9px}.empty{height:82px}button:disabled{opacity:.5;cursor:default}.cell[aria-disabled=true]{cursor:default}#transfers h3{font-size:14px;margin:14px 0 4px}#closedBadge{font-size:13px;margin-top:8px}#rateWarning{margin-bottom:4px}
